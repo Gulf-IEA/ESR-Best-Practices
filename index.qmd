@@ -5,7 +5,7 @@ editor: visual
 
 ## Purpose
 
-The purpose of this living document is to ensure reproducibility and standardization of Gulf IEA Ecosystem Status Reports. This guidance document goes through all the steps for creating an ESR in quarto, from identifying indicators to writing the final report. A Kumu map of our workflow is below. The workflow and information in this document may change as iterations of ESRs are completed, so check back often for updates. 
+The purpose of this living document is to ensure reproducibility and standardization of Gulf IEA Ecosystem Status Reports. This guidance document goes through all the steps for creating an ESR in quarto, from identifying indicators to writing the final report. A Kumu map of our workflow is below. The workflow and information in this document may change as iterations of ESRs are completed, so check back often for updates.
 
 ::: callout-important
 THIS DOCUMENT IS NOT YET COMPLETED. IT IS STILL IN DRAFT FORM.
